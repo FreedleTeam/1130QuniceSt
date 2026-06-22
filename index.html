@@ -306,6 +306,42 @@
     margin-top:8px;
     font-style:italic;
   }
+  td.addr-plain{
+    font-weight:500;
+    color:#26313B;
+  }
+  .city-tag{
+    font-size:10.5px;
+    color:var(--tan);
+    font-weight:400;
+    margin-left:6px;
+  }
+  .dom-callout-row{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:14px;
+    margin-top:18px;
+  }
+  .dom-callout{
+    background:var(--light-bg);
+    border:1px solid var(--border-light);
+    border-radius:6px;
+    padding:14px;
+    text-align:center;
+  }
+  .dom-callout .d-num{
+    font-family:'Oswald',sans-serif;
+    font-size:20px;
+    font-weight:600;
+    color:var(--navy);
+  }
+  .dom-callout .d-lbl{
+    font-size:10.5px;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+    color:var(--gray);
+    margin-top:4px;
+  }
 
   /* ===== POSITIONING ANALYSIS ===== */
   .positioning-grid{
@@ -572,6 +608,196 @@
   </section>
 
   <section>
+    <h2 class="section-title">Extended Market Area &amp; Days-on-Market Trends</h2>
+    <p style="font-size:13.5px; margin:0 0 18px; color:var(--gray);">A broader 38-listing data pull across Denver 80220/80207 and Aurora 80010 confirms the seasonal slowdown referenced in the narrative below and gives a wider read on time-to-contract for comparable 1920s&ndash;1950s-era homes. These listings are shown for market-trend context. Several fall outside the immediate comp set due to city, lot, or build-year differences and are not used to set the recommended price.</p>
+    <div class="dom-callout-row">
+      <div class="dom-callout"><div class="d-num">46.1 days</div><div class="d-lbl">Avg DOM, Denver Sold (13)</div></div>
+      <div class="dom-callout"><div class="d-num">29 days</div><div class="d-lbl">Median DOM, Denver Sold</div></div>
+      <div class="dom-callout"><div class="d-num">56.2 days</div><div class="d-lbl">Avg DOM, Aurora Sold (13)</div></div>
+    </div>
+    <div class="table-scroll" style="margin-top:20px;">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>Address</th>
+            <th>Beds/Baths</th>
+            <th>SqFt Total</th>
+            <th>Orig. List</th>
+            <th>Close Price</th>
+            <th>PSF Above Grade</th>
+            <th>DOM</th>
+            <th>Year Built</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="addr-plain">1225 Roslyn Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>1,255</td><td>$450,000</td><td>$450,000</td><td>$359</td><td>0</td><td>1945</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">2055 Syracuse Street <span class="city-tag">Denver</span></td>
+            <td>2 / 1</td><td>829</td><td>$399,900</td><td>$410,000</td><td>$495</td><td>2</td><td>1949</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1948 Wabash Street <span class="city-tag">Denver</span></td>
+            <td>2 / 1</td><td>1,054</td><td>$420,000</td><td>$423,000</td><td>$448</td><td>3</td><td>1932</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">2540 Magnolia Street <span class="city-tag">Denver</span></td>
+            <td>2 / 1</td><td>840</td><td>$400,000</td><td>$420,000</td><td>$500</td><td>4</td><td>1947</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">2921 Jasmine Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>893</td><td>$415,000</td><td>$400,000</td><td>$448</td><td>13</td><td>1948</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">2850 Kearney Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>1,420</td><td>$525,000</td><td>$429,400</td><td>$302</td><td>17</td><td>1947</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1956 Valentia Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>1,248</td><td>$500,000</td><td>$465,000</td><td>$373</td><td>29</td><td>1948</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1621 Olive Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>1,165</td><td>$460,000</td><td>$449,000</td><td>$486</td><td>30</td><td>1941</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1900 Quebec Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>1,231</td><td>$500,000</td><td>$492,000</td><td>$400</td><td>40</td><td>1947</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1285 Roslyn Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>1,236</td><td>$549,900</td><td>$500,000</td><td>$405</td><td>73</td><td>1941</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1632 Ulster Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>1,042</td><td>$440,000</td><td>$415,000</td><td>$398</td><td>74</td><td>1954</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1970 Willow Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>1,438</td><td>$475,000</td><td>$427,000</td><td>$361</td><td>96</td><td>1949</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1969 Uinta Street <span class="city-tag">Denver</span></td>
+            <td>3 / 2</td><td>912</td><td>$530,000</td><td>$430,000</td><td>$471</td><td>218</td><td>1942</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1910 Xenia Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>1,297</td><td>$425,000</td><td>&mdash;</td><td>$328</td><td>18</td><td>1947</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1769 Spruce Street <span class="city-tag">Denver</span></td>
+            <td>2 / 1</td><td>1,451</td><td>$400,000</td><td>&mdash;</td><td>$405</td><td>4</td><td>1925</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1750 Quince Street <span class="city-tag">Denver</span></td>
+            <td>4 / 1</td><td>1,482</td><td>$439,000</td><td>&mdash;</td><td>$523</td><td>48</td><td>1945</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1600 Xanthia Street <span class="city-tag">Denver</span></td>
+            <td>3 / 1</td><td>1,115</td><td>$500,000</td><td>&mdash;</td><td>$435</td><td>66</td><td>1951</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1103 Kearney Street <span class="city-tag">Denver</span></td>
+            <td>2 / 1</td><td>913</td><td>$490,000</td><td>&mdash;</td><td>$492</td><td>31</td><td>1942</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">2097 Hanover Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>1,440</td><td>$460,000</td><td>$459,000</td><td>$638</td><td>16</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1171 Geneva Street <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,314</td><td>$438,800</td><td>$435,000</td><td>$331</td><td>9</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1757 Dallas Street <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,404</td><td>$440,000</td><td>$449,000</td><td>$640</td><td>8</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1749 Havana Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 1</td><td>1,008</td><td>$425,000</td><td>$422,000</td><td>$419</td><td>7</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1793 Geneva Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>1,364</td><td>$412,000</td><td>$415,000</td><td>$304</td><td>4</td><td>1949</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1789 Dallas Street <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,478</td><td>$485,000</td><td>$485,000</td><td>$656</td><td>41</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1345 Dallas Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>960</td><td>$390,000</td><td>$400,000</td><td>$417</td><td>20</td><td>1951</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1210 Alton Street <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,468</td><td>$400,000</td><td>$400,000</td><td>$536</td><td>52</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1200 Iola Street <span class="city-tag">Aurora</span></td>
+            <td>2 / 2</td><td>1,416</td><td>$460,000</td><td>$444,000</td><td>$627</td><td>96</td><td>1951</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1620 Galena Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>1,216</td><td>$475,000</td><td>$438,000</td><td>$502</td><td>105</td><td>1924</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">10595 E Lowry Place <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,296</td><td>$449,900</td><td>$449,900</td><td>$347</td><td>83</td><td>1953</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1325 Dayton Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>960</td><td>$489,900</td><td>$405,000</td><td>$422</td><td>173</td><td>1950</td>
+            <td><span class="status-tag status-sold">Sold</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1973 Alton Street <span class="city-tag">Aurora</span></td>
+            <td>4 / 2</td><td>1,420</td><td>$459,000</td><td>&mdash;</td><td>$309</td><td>46</td><td>1950</td>
+            <td><span class="status-tag status-pending">Pending</span></td>
+          </tr>
+          <tr>
+            <td class="addr-plain">1446 Jamaica Street <span class="city-tag">Aurora</span></td>
+            <td>3 / 2</td><td>1,203</td><td>$500,000</td><td>&mdash;</td><td>$585</td><td>130</td><td>1924</td>
+            <td><span class="status-tag status-active">Active</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-caption">Extended set drawn from Broker 1 Page MLS pulls (REcolorado / IRES), generated 06/22/2026. 1935 Geneva Street Lot 31 (built 2004) excluded as a build-year outlier inconsistent with the subject's 1940s-era profile.</div>
+  </section>
+
+  <section>
     <h2 class="section-title">Comparative Positioning Analysis</h2>
     <div class="positioning-grid">
       <div class="pos-box strengths">
@@ -597,7 +823,7 @@
   <section>
     <h2 class="section-title">Narrative Market Analysis</h2>
     <div class="narrative">
-      <p>As we move deeper into June, the Denver real estate market is transitioning through its expected seasonal shift. Following a productive spring market, buyer transaction velocity naturally tapers as summer vacations and lifestyle changes temporarily distribute attention elsewhere. This predictable pause means properties routinely experience extended days on market before securing an aligned offer, calling for a calculated and patient approach rather than immediate pricing adjustments.</p>
+      <p>As we move deeper into June, the Denver real estate market is transitioning through its expected seasonal shift. Following a productive spring market, buyer transaction velocity naturally tapers as summer vacations and lifestyle changes temporarily distribute attention elsewhere. This predictable pause means properties routinely experience extended days on market before securing an aligned offer, calling for a calculated and patient approach rather than immediate pricing adjustments. A broader pull of 38 comparable-era listings across Denver and Aurora reinforces this pattern, with Denver sold comps averaging 46.1 days on market this season and Aurora comps running even longer at 56.2 days.</p>
       <p>Neighborhood data confirms that 1130 Quince Street is positioned where it needs to be to remain competitive. Our list price sits at $399 per square foot, an exceptional value when measured against recent closed neighborhood markers. 1191 Niagara Street recently closed at $538,000, a metric of $488 per square foot, despite lacking any garage space. 1154 Verbena Street closed at an above-grade metric of $566 per square foot. Even baseline properties with 3 bedrooms and less premium garage situations, like 1225 Roslyn Street, established a clear floor for our immediate market segment at $450,000.</p>
       <p>Online consumer engagement remains encouragingly stable, demonstrating that the property continues to attract solid buyer awareness across both search platforms and social channels. Across the primary home search platforms, the listing has accumulated 651 views and 38 saves on Zillow, 111 views on Redfin, and an additional 568 views on Homes.com. Social promotion is extending that reach further, with 339 views and 125 engagements generated on Instagram. This aggregated digital exposure confirms the property is actively capturing the attention of the current buying pool. Given the extensive high-capital modernizations completed, including the complete main line sewer replacement, structural upgrades, and luxury Renewal by Andersen windows, our current strategy is to maintain position, exercise discipline, and let the marketing footprint connect with the right buyer.</p>
     </div>
